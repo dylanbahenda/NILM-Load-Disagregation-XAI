@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Local IDE configuration
+.vscode/
+.idea/
+
+# Large raw datasets or checkpoints (if generated)
+house_2/
+plots/
+results/
+summary/
+checkpoints/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
